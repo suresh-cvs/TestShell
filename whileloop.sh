@@ -4,4 +4,4 @@ while IFS=read -r line
 do
 echo $line
 
-doone < conversation.sh
+done < conversation.sh
